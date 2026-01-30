@@ -9,7 +9,7 @@ const Contact = () => {
           <span className="inline-block py-1 px-3 rounded-full bg-white/10 text-primary text-sm font-medium mb-6 backdrop-blur-sm border border-white/10">
             Get in Touch
           </span>
-          <h1 className="text-4xl font-bold tracking-tight sm:text-6xl mb-6">Contact Us</h1>
+          <h1 className="text-4xl font-bold tracking-tight sm:text-6xl mb-6 text-white">Contact Us</h1>
           <p className="mt-4 text-xl text-gray-300">
             We'd love to hear from you. Drop us a line!
           </p>
@@ -29,7 +29,7 @@ const Contact = () => {
             <div className="absolute top-0 right-0 w-64 h-64 bg-primary opacity-10 rounded-full transform translate-x-1/2 -translate-y-1/2"></div>
             
             <div>
-              <h2 className="text-3xl font-bold mb-8">Contact Information</h2>
+              <h2 className="text-3xl font-bold mb-8 text-white">Contact Information</h2>
               <div className="space-y-8">
                 <div className="flex items-start group">
                   <div className="flex-shrink-0 w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-secondary transition-colors">

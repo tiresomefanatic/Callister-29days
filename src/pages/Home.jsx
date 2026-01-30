@@ -16,7 +16,7 @@ const Home = () => {
           <span className="inline-block py-1 px-3 rounded-full bg-white/10 text-primary text-sm font-medium mb-6 backdrop-blur-sm border border-white/10">
             Holistic Business Consulting
           </span>
-          <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-8 leading-tight">
+          <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-8 leading-tight text-white">
             Manage your business <br/>
             <span className="text-primary italic">holistically.</span>
           </h1>

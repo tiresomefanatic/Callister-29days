@@ -22,7 +22,7 @@ const ServiceLayout = ({
           <div className="absolute inset-0 bg-gradient-to-t from-secondary to-transparent"></div>
         </div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-7xl mb-6">
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-7xl mb-6 text-white">
             {title}
           </h1>
         </div>
